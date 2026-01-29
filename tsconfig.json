@@ -1,6 +1,6 @@
 {
   "extends": "./tsconfig.base.json",
-  "compileOnSave": false,
+  "compilerOptions": {},
   "files": [],
-  "references": []
+  "references": [{ "path": "apps/app-a" }, { "path": "apps/app-b" }, { "path": "packages/shared" }]
 }
