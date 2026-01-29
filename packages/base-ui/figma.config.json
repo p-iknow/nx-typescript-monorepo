@@ -1,0 +1,11 @@
+{
+  "codeConnect": {
+    "parser": "react",
+    "include": ["src/components/**/*.figma.tsx", "src/components/**/*.tsx", "src/lib/**/*.ts", "src/hooks/**/*.ts"],
+    "importPaths": {
+      "src/components/*": "@org/base-ui/components/*",
+      "src/lib/*": "@org/base-ui/lib/*",
+      "src/hooks/*": "@org/base-ui/hooks/*"
+    }
+  }
+}
