@@ -10,13 +10,16 @@
     "build": "nx run-many -t build",
     "dev": "nx run-many -t dev",
     "typecheck": "nx run-many -t typecheck",
+    "test": "nx run-many -t test",
     "check": "pnpm lint && pnpm format:check && pnpm typecheck"
   },
   "devDependencies": {
+    "@vitest/coverage-v8": "^4.0.18",
     "nx": "22.4.2",
     "oxfmt": "^0.27.0",
     "oxlint": "^1.41.0",
-    "typescript": "catalog:"
+    "typescript": "catalog:",
+    "vitest": "^4.0.18"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
