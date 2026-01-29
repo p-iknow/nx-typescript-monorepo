@@ -2,5 +2,10 @@
   "extends": "./tsconfig.base.json",
   "compilerOptions": {},
   "files": [],
-  "references": [{ "path": "apps/app-a" }, { "path": "apps/app-b" }, { "path": "packages/shared" }]
+  "references": [
+    { "path": "apps/app-a" },
+    { "path": "apps/app-b" },
+    { "path": "packages/base-ui" },
+    { "path": "packages/shared" }
+  ]
 }

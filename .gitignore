@@ -27,3 +27,4 @@ routeTree.gen.ts
 Thumbs.db
 pnpm-debug.log*
 npm-debug.log
+.env
