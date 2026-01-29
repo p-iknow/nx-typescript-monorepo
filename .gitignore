@@ -1,13 +1,43 @@
+# Dependencies
 node_modules
-dist
-tmp
-.output
-*.tsbuildinfo
-routeTree.gen.ts
 
+# Build outputs
+dist
+.output
+tmp
+*.tsbuildinfo
+
+# TanStack Start
+routeTree.gen.ts
+.tanstack
+
+# Nx
 .nx/cache
 .nx/workspace-data
 
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Coverage & testing
+/coverage
+*.lcov
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# IDEs
 /.idea
 .project
 .classpath
@@ -15,16 +45,18 @@ routeTree.gen.ts
 *.launch
 .settings/
 *.sublime-workspace
+*.sublime-project
+*.swp
+*.swo
+*~
 
+# VSCode (keep shared settings)
 .vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
 
-/coverage
-.DS_Store
-Thumbs.db
-pnpm-debug.log*
-npm-debug.log
-.env
+# Vinxi / Nitro (TanStack Start SSR build)
+.vinxi
+.nitro
