@@ -1,0 +1,22 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "ignoreFiles": [".claude/**", "sheriff.config.ts"],
+  "ignoreDependencies": ["tailwindcss", "@tailwindcss/vite", "@testing-library/react"],
+  "workspaces": {
+    ".": {
+      "ignoreDependencies": ["@vitest/coverage-v8", "vitest"]
+    },
+    "apps/*": {
+      "entry": ["src/router.tsx", "src/routes/**/*.tsx", "src/routeTree.gen.ts"],
+      "project": ["src/**/*.{ts,tsx}"],
+      "ignore": ["src/routeTree.gen.ts"]
+    },
+    "packages/shared": {
+      "includeEntryExports": true
+    },
+    "packages/base-ui": {
+      "entry": ["src/components/*.tsx", "src/lib/*.ts", "src/hooks/*.ts"],
+      "project": ["src/**/*.{ts,tsx}"]
+    }
+  }
+}
