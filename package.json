@@ -11,9 +11,11 @@
     "dev": "nx run-many -t dev",
     "typecheck": "nx run-many -t typecheck",
     "test": "nx run-many -t test",
-    "check": "pnpm lint && pnpm format:check && pnpm typecheck"
+    "sheriff": "sheriff verify",
+    "check": "pnpm lint && pnpm format:check && pnpm typecheck && pnpm sheriff"
   },
   "devDependencies": {
+    "@softarc/sheriff-core": "^0.19.6",
     "@vitest/coverage-v8": "catalog:",
     "nx": "22.4.3",
     "oxfmt": "^0.27.0",

@@ -32,4 +32,5 @@ jobs:
 
       - run: pnpm lint
       - run: pnpm format:check
+      - run: pnpm sheriff
       - run: npx nx run-many -t typecheck build
