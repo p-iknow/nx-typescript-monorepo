@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
 
-import { Button } from '@org/base-ui/components/button'
+import { Button } from '@repo/base-ui/components/button'
 
 const meta = {
   title: 'Components/Button',

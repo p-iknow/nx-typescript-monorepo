@@ -1,5 +1,5 @@
 {
-  "name": "@org/app-b",
+  "name": "@repo/app-b",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -15,8 +15,8 @@
     "build-storybook": "storybook build"
   },
   "dependencies": {
-    "@org/base-ui": "workspace:*",
-    "@org/shared": "workspace:*",
+    "@repo/base-ui": "workspace:*",
+    "@repo/shared": "workspace:*",
     "@tanstack/react-router": "catalog:",
     "@tanstack/react-router-devtools": "catalog:",
     "@tanstack/react-start": "catalog:",

@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { greet } from '@org/shared'
+import { greet } from '@repo/shared'
 
 export const Route = createFileRoute('/')({
   component: Home,

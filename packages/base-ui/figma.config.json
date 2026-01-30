@@ -3,9 +3,9 @@
     "parser": "react",
     "include": ["src/components/**/*.figma.tsx", "src/components/**/*.tsx", "src/lib/**/*.ts", "src/hooks/**/*.ts"],
     "importPaths": {
-      "src/components/*": "@org/base-ui/components/*",
-      "src/lib/*": "@org/base-ui/lib/*",
-      "src/hooks/*": "@org/base-ui/hooks/*"
+      "src/components/*": "@repo/base-ui/components/*",
+      "src/lib/*": "@repo/base-ui/lib/*",
+      "src/hooks/*": "@repo/base-ui/hooks/*"
     }
   }
 }

@@ -15,7 +15,7 @@ Nx 22.4 monorepo with pnpm workspaces for TanStack Start multi-app architecture.
 │   ├── app-a/            # TanStack Start app (port 3001)
 │   └── app-b/            # TanStack Start app (port 3002)
 ├── packages/
-│   └── shared/           # Shared library (@org/shared), source-level sharing
+│   └── shared/           # Shared library (@repo/shared), source-level sharing
 ├── .github/workflows/    # CI: lint, format, typecheck, build
 ├── nx.json               # Minimal — targetDefaults only, NO plugins
 ├── tsconfig.base.json    # Strict TS, ESNext module, Bundler resolution
@@ -73,15 +73,15 @@ Nx 22.4 monorepo with pnpm workspaces for TanStack Start multi-app architecture.
 pnpm install
 
 # Dev server (single app)
-pnpm --filter @org/app-a dev        # port 3001
-pnpm --filter @org/app-b dev        # port 3002
+pnpm --filter @repo/app-a dev        # port 3001
+pnpm --filter @repo/app-b dev        # port 3002
 
 # Dev server (all apps via Nx)
 pnpm dev                             # nx run-many -t dev
 
 # Build
 pnpm build                           # nx run-many -t build
-npx nx build @org/app-a              # single app
+npx nx build @repo/app-a              # single app
 
 # Typecheck
 pnpm typecheck                       # nx run-many -t typecheck
@@ -106,8 +106,8 @@ npx nx run-many -t build typecheck   # run multiple targets
 ## DEPENDENCY GRAPH
 
 ```
-@org/app-a  ──→  @org/shared
-@org/app-b  ──→  @org/shared
+@repo/app-a  ──→  @repo/shared
+@repo/app-b  ──→  @repo/shared
 ```
 
 Nx `typecheck` target has `dependsOn: ["^typecheck"]` — shared builds declarations before apps typecheck.
