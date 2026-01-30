@@ -29,6 +29,12 @@
     },
     "test": {
       "cache": true
+    },
+    "storybook": {
+      "cache": false
+    },
+    "build-storybook": {
+      "cache": true
     }
   }
 }

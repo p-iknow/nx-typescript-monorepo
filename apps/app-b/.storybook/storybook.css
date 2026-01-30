@@ -1,0 +1,4 @@
+@import 'tailwindcss';
+@import '@org/base-ui/styles/globals.css';
+
+@source "../../../packages/base-ui/src";
