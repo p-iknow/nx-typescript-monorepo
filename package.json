@@ -14,12 +14,12 @@
     "check": "pnpm lint && pnpm format:check && pnpm typecheck"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^4.0.18",
+    "@vitest/coverage-v8": "catalog:",
     "nx": "22.4.3",
     "oxfmt": "^0.27.0",
     "oxlint": "^1.42.0",
     "typescript": "catalog:",
-    "vitest": "^4.0.18"
+    "vitest": "catalog:"
   },
   "pnpm": {
     "onlyBuiltDependencies": [

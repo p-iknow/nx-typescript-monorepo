@@ -48,14 +48,15 @@
   "devDependencies": {
     "@figma/code-connect": "^1.3.12",
     "@tailwindcss/vite": "catalog:",
-    "@testing-library/jest-dom": "^6.9.1",
-    "@testing-library/react": "^16.3.2",
+    "@testing-library/jest-dom": "catalog:",
+    "@testing-library/react": "catalog:",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
-    "jsdom": "^27.4.0",
+    "jsdom": "catalog:",
     "tailwindcss": "catalog:",
-    "tw-animate-css": "^1.2.9",
+    "tsc-alias": "catalog:",
+    "tw-animate-css": "catalog:",
     "typescript": "catalog:",
-    "vitest": "^4.0.18"
+    "vitest": "catalog:"
   }
 }
