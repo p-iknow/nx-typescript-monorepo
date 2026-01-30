@@ -5,20 +5,24 @@
   "type": "module",
   "exports": {
     "./components/*": {
-      "types": "./src/components/*.tsx",
-      "default": "./src/components/*.tsx"
+      "@repo/source": "./src/components/*.tsx",
+      "types": "./dist/components/*.d.ts",
+      "default": "./dist/components/*.js"
     },
     "./lib/*": {
-      "types": "./src/lib/*.ts",
-      "default": "./src/lib/*.ts"
+      "@repo/source": "./src/lib/*.ts",
+      "types": "./dist/lib/*.d.ts",
+      "default": "./dist/lib/*.js"
     },
     "./hooks/*": {
-      "types": "./src/hooks/*.ts",
-      "default": "./src/hooks/*.ts"
+      "@repo/source": "./src/hooks/*.ts",
+      "types": "./dist/hooks/*.d.ts",
+      "default": "./dist/hooks/*.js"
     },
     "./styles/*.css": "./src/styles/*.css"
   },
   "scripts": {
+    "build": "tsc -b tsconfig.build.json && tsc-alias -p tsconfig.build.json",
     "typecheck": "tsc -b",
     "test": "vitest run --passWithNoTests",
     "figma:connect": "figma connect",

@@ -8,5 +8,8 @@ export default defineConfig({
   server: {
     port: 3002,
   },
+  resolve: {
+    conditions: ['@repo/source'],
+  },
   plugins: [tailwindcss(), tsConfigPaths(), tanstackStart(), viteReact()],
 })

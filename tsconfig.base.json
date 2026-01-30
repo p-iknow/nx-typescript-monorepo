@@ -16,6 +16,7 @@
     "noFallthroughCasesInSwitch": true,
     "noImplicitOverride": true,
     "allowJs": true,
-    "noEmit": true
+    "noEmit": true,
+    "customConditions": ["@repo/source"]
   }
 }
